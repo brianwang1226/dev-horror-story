@@ -1,4 +1,6 @@
 // The One-Sentence Dev Horror Story entry.
+// Two beats: a fast deploy and a green dashboard (everything looks fine),
+// then the break — the first user to notice was charged 14 times.
 // Writes one sentence to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
